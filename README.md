@@ -4,6 +4,9 @@ Interactive E-commerce Sales Dashboard built using Power BI to analyze sales per
 ## Project Overview
 This project presents an interactive Power BI dashboard designed to analyze e-commerce sales performance and generate actionable business insights.
 
+## Dashboard
+![image alt](https://github.com/shagun-datahub/Ecommerce_Dashboard_PowerBI/blob/f0e5baa48a382905fc36dbaa15c51564d760c50d/Screenshot.png)
+
 ## Objectives
 - Monitor overall sales performance
 - Analyze profit trends over time
